@@ -254441,6 +254441,9 @@ $doc,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 ||wealthsimple.com^$doc,removeparam=ajs_aid
 ref=liberalcurrents.com$doc,removeparam=ref
 ||thehub.ca^$doc,removeparam=hubcta
+||opentable.ca^$doc,removeparam=ot_marketing
+||opentable.com^$doc,removeparam=avt
+||opentable.com^$doc,removeparam=corrid
 $removeparam=w,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk|if.com.au
 $removeparam=h,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk
 $removeparam=width,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu
