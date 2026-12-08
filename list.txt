@@ -1,6 +1,6 @@
 ! Title: Custom uBlock Origin Combo List
 ! Expires: 1 day
-! Last updated: 07/12/2026
+! Last updated: 08/12/2026
 ! Homepage: https://github.com/NaveenPNair/uBlock-Origin-Filterlist-Generator
 ! Combined from 14 filter lists
 
@@ -242330,6 +242330,7 @@ utm_source=PWNgames$document,domain=opera.com
 ||rockvbn.com^$document
 ||rbxtips2026-v7.blogspot.com^$all
 ||rbxtips2026-v49.blogspot.com^$all
+||rbxtips2026-vn8.blogspot.com^$all
 ||rbxtips2026-*.blogspot.com^$document
 ||healthnewser.com^$document
 ||onhealthdigest.com^$document
@@ -246587,6 +246588,8 @@ ref=liberalcurrents.com$doc,removeparam=ref
 ||opentable.ca^$doc,removeparam=ot_marketing
 ||opentable.com^$doc,removeparam=avt
 ||opentable.com^$doc,removeparam=corrid
+.com/*/status/$doc,removeparam=a,domain=twitter.com|x.com
+.com/*/status/$doc,removeparam=s,domain=twitter.com|x.com
 $removeparam=w,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk|if.com.au
 $removeparam=h,domain=files.wordpress.com|store.playstation.com|s-microsoft.com|store-images.microsoft.com|dr.dk
 $removeparam=width,domain=i-viaplay.com.akamaized.net|media.discordapp.net|tvno.nu
