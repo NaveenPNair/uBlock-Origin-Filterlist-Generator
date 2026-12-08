@@ -219375,8 +219375,8 @@ ajc.com##+js(ra, class, div.story-paygate_placeholder, stay)
 ajc.com##div.video-blocker
 ajc.com##+js(set, window.Fusion.globalContent._id, 0)
 ajc.com##+js(set, window.Fusion.globalContent.content_restrictions.content_code, 0)
-alternatives-economiques.fr###temp-paywall
-alternatives-economiques.fr##+js(ra, style, div[data-ae-poool], stay)
+alternatives-economiques.fr##+js(ra, class, div.paywall-fallback, stay)
+alternatives-economiques.fr##div#paywall-fallback-message
 ambito.com##+js(cookie-remover, TDNotesRead)
 ||americanaffairsjournal.org/wp-content/mu-plugins/app/src/paywall/paywall.js$script,~third-party
 ||anandabazar.com/subscription-assets/js/paywall*.js$script,~third-party
