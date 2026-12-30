@@ -266876,7 +266876,7 @@ $removeparam=intcmp
 $removeparam=sourceid,domain=~google.*|~youtube.com|~35.190.94.206|~206.94.190.35.bc.googleusercontent.com
 $doc,removeparam=/^sharedid=.*$/i
 $removeparam=affiliates_ad_id
-$removeparam=campaign_id,domain=~kochava.com|~unisportstore.*
+$removeparam=campaign_id,domain=~kochava.com|~unisportstore.*|~harnessgiving.org
 $removeparam=wmlspartner
 $removeparam=wpa_bd
 $removeparam=wpa_pg_seller_id
